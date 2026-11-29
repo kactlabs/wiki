@@ -54,4 +54,13 @@ Kactii AI is a GenAI startup building products and training programs. We're look
 
 ## Skills
 
-`Sales` `Business Development` `Lead Generation` `Cold Calling` `Negotiation` `Client Relationship Management` `CRM` `B2B Sales` `EdTech Sales` `Closing Deals`
+* Sales
+* Business Development
+* Lead Generation
+* Cold Calling
+* Negotiation
+* Client Relationship Management
+* CRM
+* B2B Sales
+* EdTech Sales
+* Closing Deals
