@@ -3,9 +3,13 @@
 # Sales Executive
 
 **Company:** Kactii AI
+
 **Workplace:** Remote (onsite client visits when required)
+
 **Job Type:** Full-time
+
 **Seniority:** Mid-Senior Level
+
 **Experience:** Minimum 3 years
 
 ---
