@@ -44,6 +44,7 @@ Kactii AI is a GenAI startup building products and training programs. We're look
 
 ## What We Offer
 
+* Competitive salary as per local standards
 * Minimum 10% share on all sales you bring in
 * Remote work
 * Travel expenses covered for onsite visits
