@@ -82,6 +82,8 @@ We do simple and smart apps mostly for POC purposes with scaling options which c
   * [Orientation Test](orientation-test)
   * [Orientation Setup Details](orientation.md)
 
+  * [Mylearning/GitBook](mylearning-gitbook.md)
+
 ## Gamified Learning
   * [Kactii Gamified Learning](kactii-gamified-learning.md)
   * [ChatMate](chatmate.md)
