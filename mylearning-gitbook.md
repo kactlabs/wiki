@@ -44,7 +44,7 @@ This guide explains how to create, publish and update a personal learning docume
 19. In the pop-up window, check the URL. **It must not contain any numbers.**
 
 ![GitBook URL example - should not contain numbers](images/gitbook-url-published.jpeg)  
-*Example of a URL that needs to be changed (see step 20).*
+*Example of a URL that needs to be changed .*
 
 ## 6. Updating the URL
 
